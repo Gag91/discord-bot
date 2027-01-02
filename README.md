@@ -21,7 +21,7 @@ conan build . --build=missing -pr:a profiles/gcc-16
 token = "BOT_TOKEN"
 ```
 
-`config.toml` is ignored by git. the bot warns if its permissions are not `0600` when loading.
+The bot warns if the config file's permissions are not `0600` when loading.
 
 ## Run
 ```bash
